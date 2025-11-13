@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+body {
+  background-image: url('./assets/bg.jpg'); /* 👈 ye image ka path hai */
+  background-size: cover;         /* pure page pe image fit karega */
+  background-position: center;    /* center me rahegi */
+  background-repeat: no-repeat;   /* repeat nahi hogi */
+  height: 100vh;                  /* full height cover kare */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* 0.6 = dark overlay */
+  z-index: -1;
+}
